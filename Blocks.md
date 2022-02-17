@@ -45,3 +45,5 @@ This admittedly ugly sapling can be turned into a BeastBoss tree. They drop from
 It has a 40% chance of increasing Composter level when put in a Composter.
 ### BeastBoss Sign
 Doesn't need much explanation other than, Needs Iron Axe.
+### BeastBoss Leaves
+The leaves on the BeastBoss Tree, they need to either have decayed or be mined with a hoe to drop items.
