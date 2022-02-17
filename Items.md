@@ -21,3 +21,33 @@ This is a very useful tool, provided you have magic (you do). Here are the uses 
 Repairable with BeastBossanium Ingot.
 ### BeastBoss Banana
 This is a food source that drops from BeastBoss Leaves as often as Apples drop from Oak Leaves. It restores 3.5 hunger bars and fills your saturation.<br> Has 100% chance of filling Composter level.
+### BeastBossanium Carrot
+Combine a carrot with a BeastBossanium Ingot in a smithing table to get these carrots. As a food source, they are bad. However, there are bonuses:<br>
+* 50% chance of getting Strength I
+* 50% chance of getting Resistance II
+* 50% chance of getting Health Boost II
+* 50% chance of getting Fire Resistance
+* 50% chance of getting Haste II
+* 50% chance of getting Night Vision
+* 50% chance of getting Regeneration I
+* 50% chance of getting Water Breathing
+###
+All of these effects last 40s. Also, these carrots will not burn up in flames or lava.
+### BeastBossanium Sword
+This sword deals 10 Attack Damage. It has 1.7 Attack Speed. It, like all BeastBossanium Tools, has 2500 durability.
+### BeastBossanium Pickaxe
+This pickaxe mines with speed 12, as do all BeastBossanium Digger Items. It is a good pickaxe. It, like all BeastBossanium Gear, has enchantability level 16. (Diamond = 14, Netherite = 15, Gold = 22)
+### BeastBossanium Axe
+This axe has 12 Attack Damage with 1.1 Attack Speed. It, like all BeastBossanium Gear (more on that later), can be destroyed by fire, lava, cactus, explosions and lightning.
+### BeastBossanium Shovel
+This shovel is very normal, but quick.
+### BeastBossanium Hoe
+I have made the hoe very special, it has 7 attack damage instead of 1. It is also very quick at dealing damage, with 2 attack speed.
+### BeastBossanium Armour
+All these armour items are like netherite but have 1 extra Armour Toughness and Knockback resistance point. The durability values are:
+* Helmet: 
+* Chestplate: 
+* Leggings: 
+* Boots: 
+### Starbiomatic Energy Ball
+This is a fuel that smelts for 1280 seconds. (2 Stacks of Most Items) Also, better textures would be gratefully received.
