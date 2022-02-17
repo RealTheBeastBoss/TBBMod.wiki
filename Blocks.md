@@ -17,4 +17,4 @@ This block can convert diamonds to certain resources. Here is a list:<br>
 ### 
 _Unfortunately, you cannot use hoppers for the Diamond Converter (let's call it a feature, not a bug)_
 ### BeastBossanium Block
-This block is the resource block
+This block is the resource block of BeastBossanium ingots. It currently has no other functionality.
