@@ -17,4 +17,10 @@ This block can convert diamonds to certain resources. Here is a list:<br>
 ### 
 _Unfortunately, you cannot use hoppers for the Diamond Converter (let's call it a feature, not a bug)_
 ### BeastBossanium Block
-This block is the resource block of BeastBossanium ingots. It currently has no other functionality.
+This block is the resource block of BeastBossanium Ingots. It currently has no other functionality. Needs Iron Pickaxe to break.
+### Raw BeastBossanium Block
+This is the resource block of the Raw BeastBossanium Ingot. It works like in vanilla. Needs Iron Pickaxe to Break.
+### BeastBossanium Ore
+This is the stone ore variant of BeastBossanium. You find it between Y=16 and Y=0, generating on average every 4 chunks. Requires Diamond Pickaxe.
+### Deepslate BeastBossanium Ore
+This is the deepslate ore variant of BeastBossanium. You find it between Y=0 and Y=-64, generating on average every 2 chunks. Requires Diamond Pickaxe.
