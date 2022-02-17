@@ -38,3 +38,10 @@ This is fairly obvious but there are some differences... firstly, you cannot mak
 * BeastBoss Trapdoor
 * BeastBoss Door
 * Things you can make with the other planks (e.g. Lecterns, Bookshelves, Chests etc.)
+### BeastBoss Flower
+This flower can be crafted into blue dye, made into Haste suspicious stew (10 secs) and placed in a plant pot. Generates on average once every 64 chunks.<br> Has 100% chance of increasing Composter level when put in a Composter.
+### BeastBoss Sapling
+This admittedly ugly sapling can be turned into a BeastBoss tree. They drop from BeastBoss Leaves as often as Oak Saplings drop from Oak Leaves.<br>
+It has a 40% chance of increasing Composter level when put in a Composter.
+### BeastBoss Sign
+Doesn't need much explanation other than, Needs Iron Axe.
