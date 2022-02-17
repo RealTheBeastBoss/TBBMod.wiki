@@ -1,4 +1,4 @@
-# Blocks (Under Construction)
+# Blocks
 ### Diamond Converter
 This block can convert diamonds to certain resources. Here is a list:<br>
 * Diamond + Coal = 32 Coal
