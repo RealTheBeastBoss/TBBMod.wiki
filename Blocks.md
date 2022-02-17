@@ -28,4 +28,13 @@ This is the deepslate ore variant of BeastBossanium. You find it between Y=0 and
 This is the wood of the BeastBoss tree. It can be stripped and turned into wood blocks. It needs an Iron Axe to break.<br>
 The BeastBoss Tree generates on average once every 256 chunks (although it seems more common than that) in biomes you would typically find vegetation.
 ### BeastBoss Planks
-This is fairly obvious but there are some differences... firstly, you cannot make BeastBoss boats (waiting for documentation to come out). Needs Iron Axe.
+This is fairly obvious but there are some differences... firstly, you cannot make BeastBoss boats (waiting for documentation to come out). Needs Iron Axe.<br> With the planks you can make:
+* BeastBoss Slab
+* BeastBoss Fence
+* BeastBoss Fence Gate
+* BeastBoss Stairs
+* BeastBoss Button
+* BeastBoss Pressure Plate
+* BeastBoss Trapdoor
+* BeastBoss Door
+* Things you can make with the other planks (e.g. Lecterns, Bookshelves, Chests etc.)
