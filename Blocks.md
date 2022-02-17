@@ -13,5 +13,5 @@ This block can convert diamonds to certain resources. Here is a list:<br>
 * Diamond + Lapis = 16 Lapis
 * Diamond + Golden Carrot = 9 Golden Carrots
 * Diamond + BeastBossanium Carrot = 4 BeastBossanium Carrots
-* Diamond + Redstone Dust = 64 Redstone Dust
+* Diamond + Redstone Dust = 64 Redstone Dust <br>
 Unfortunately, you cannot use hoppers for the Diamond Converter (let's call it a feature, not a bug)
