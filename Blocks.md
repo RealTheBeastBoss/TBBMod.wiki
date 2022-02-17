@@ -24,3 +24,8 @@ This is the resource block of the Raw BeastBossanium Ingot. It works like in van
 This is the stone ore variant of BeastBossanium. You find it between Y=16 and Y=0, generating on average every 4 chunks. Requires Diamond Pickaxe.
 ### Deepslate BeastBossanium Ore
 This is the deepslate ore variant of BeastBossanium. You find it between Y=0 and Y=-64, generating on average every 2 chunks. Requires Diamond Pickaxe.
+### BeastBoss Log (All Variants)
+This is the wood of the BeastBoss tree. It can be stripped and turned into wood blocks. It needs an Iron Axe to break.<br>
+The BeastBoss Tree generates on average once every 256 chunks (although it seems more common than that) in biomes you would typically find vegetation.
+### BeastBoss Planks
+This is fairly obvious but there are some differences... firstly, you cannot make BeastBoss boats (waiting for documentation to come out). Needs Iron Axe.
