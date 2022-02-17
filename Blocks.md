@@ -16,3 +16,5 @@ This block can convert diamonds to certain resources. Here is a list:<br>
 * Diamond + Redstone Dust = 64 Redstone Dust
 ### 
 _Unfortunately, you cannot use hoppers for the Diamond Converter (let's call it a feature, not a bug)_
+### BeastBossanium Block
+This block is the resource block
