@@ -51,3 +51,6 @@ All these armour items are like netherite but have 1 extra Armour Toughness and 
 * Boots: 
 ### Starbiomatic Energy Ball
 This is a fuel that smelts for 1280 seconds. (2 Stacks of Most Items) Also, better textures would be gratefully received.
+### Strong BeastBossanium Gear
+If you smith a piece of BeastBossanium Gear or the BeastBoss Wand with a Netherite Ingot, it will become stronger. <br>
+This doesn't increase damage, speed or durability. All it does is make the item immune to damage by fire, lava, cactus, explosions and lightning.
