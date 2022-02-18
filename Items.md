@@ -1,7 +1,7 @@
 # Items
 ### BeastBossanium Ingot
 This is the main resource used to craft almost everything in the Mod.<br>It is stronger than Netherite but can be destroyed by fire.<br>
-### Raw BeastBossanium Ingot
+### Raw BeastBossanium Chunk
 This is what you get when you mine BeastBossanium Ore, it works like the raw ores in vanilla Minecraft. It takes twice as long to smelt compared to every other item.<br>
 ### BeastBoss Wand
 This is a very useful tool, provided you have magic (you do). Here are the uses for the wand:
