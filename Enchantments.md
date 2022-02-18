@@ -25,11 +25,11 @@ It does not have any mutual exclusivity. If you attack with this equipped, you h
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;duration = 8 * 20; // 8 seconds<br>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;<br>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;case 2:<br>
-          chance = 0.75f; // 25% chance (1 in 4)<br>
-          duration = 12 * 20; // 12 seconds<br>
-          break;<br>
-      case 3:<br>
-          chance = 0.6667f; // 33.33% chance (1 in 3)<br>
-          duration = 20 * 20; // 20 seconds<br>
-          break;<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;chance = 0.75f; // 25% chance (1 in 4)<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;duration = 12 * 20; // 12 seconds<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;case 3:<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;chance = 0.6667f; // 33.33% chance (1 in 3)<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;duration = 20 * 20; // 20 seconds<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;<br>
  }
