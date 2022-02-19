@@ -21,9 +21,10 @@ This block is the resource block of BeastBossanium Ingots. It currently has no o
 ### Raw BeastBossanium Block
 This is the resource block of the Raw BeastBossanium Ingot. It works like in vanilla. Needs Iron Pickaxe to Break.
 ### BeastBossanium Ore
-This is the stone ore variant of BeastBossanium. You find it between Y=16 and Y=0, generating on average once every 2 chunks. Requires Diamond Pickaxe.
+This is the stone ore variant of BeastBossanium. You find it between Y=16 and Y=0, generating on average once every 2 chunks.<br>
+Being most common at Y=0. Requires Diamond Pickaxe.
 ### Deepslate BeastBossanium Ore
-This is the deepslate ore variant of BeastBossanium. You find it between Y=0 and Y=-64, generating on average once every chunk. Requires Diamond Pickaxe.
+This is the deepslate ore variant of BeastBossanium. You find it between Y=0 and Y=-64, generating on average once every chunk.<br> Being most common at Y=-59. Requires Diamond Pickaxe.
 ### BeastBoss Log (All Variants)
 This is the wood of the BeastBoss tree. It can be stripped and turned into wood blocks. It needs an Iron Axe to break.<br>
 The BeastBoss Tree generates on average once every 256 chunks (although it seems more common than that) in biomes you would typically find vegetation.
