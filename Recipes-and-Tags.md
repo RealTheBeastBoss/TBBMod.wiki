@@ -1,4 +1,5 @@
-# Diamond Converter Recipe JSON
+# Recipes and Tags
+## Diamond Converter Recipe JSON
 ### How to make custom Diamond Converter recipes:
 Firstly, you need to have a datapack to put them in, if you don't know how to do that, there are many good tutorials on YouTube.<br>
 Once you have a datapack, inside the "data" folder you need to create a folder named "tbbmod", one inside that called "recipes". This is where you'd put your JSON files. <br>
@@ -19,3 +20,4 @@ As an example, here is the recipe file for the Diamond to BeastBoss Banana (diam
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"count": 8<br>
 &nbsp;&nbsp;&nbsp;}<br>
 }
+## Wood Changer Valuables Tag
