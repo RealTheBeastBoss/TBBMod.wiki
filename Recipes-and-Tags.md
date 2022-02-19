@@ -21,3 +21,5 @@ As an example, here is the recipe file for the Diamond to BeastBoss Banana (diam
 &nbsp;&nbsp;&nbsp;}<br>
 }
 ## Wood Changer Valuables Tag
+### What is it used for?
+This tag is used by the BeastBoss Wand to determine what blocks are considered valuable.<br>
