@@ -44,7 +44,8 @@ This shovel is very normal, but quick.
 ### BeastBossanium Hoe
 I have made the hoe very special, it has 7 attack damage instead of 1. It is also very quick at dealing damage, with 2 attack speed.
 ### BeastBossanium Armour
-All these armour items are like netherite but have 1 extra Armour Toughness and Knockback resistance point. The durability values are:
+All these armour items are like netherite but have 1 extra Armour Toughness and Knockback resistance point. Having all armour pieces give Speed I.<br>
+The durability values are:
 * Helmet: 
 * Chestplate: 
 * Leggings: 
