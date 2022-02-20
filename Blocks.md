@@ -48,3 +48,5 @@ It has a 40% chance of increasing Composter level when put in a Composter.
 Doesn't need much explanation other than, Needs Iron Axe.
 ### BeastBoss Leaves
 The leaves on the BeastBoss Tree, they need to either have decayed or be mined with a hoe to drop items.
+### Paintings
+I have made 2 paintings, "BeastBossanium Collection" and "BeastBoss Tree Painting".
