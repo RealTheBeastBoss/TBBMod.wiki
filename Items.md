@@ -42,7 +42,8 @@ All of these effects last 40s. Also, these carrots will not burn up in flames or
 This sword deals 10 Attack Damage. It has 1.7 Attack Speed. It, like all BeastBossanium Tools, has 2500 durability.<br>
 ![BeastBossanium Sword](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_sword.png)
 ### BeastBossanium Pickaxe
-This pickaxe mines with speed 12, as do all BeastBossanium Digger Items. It is a good pickaxe. It, like all BeastBossanium Gear, has enchantability level 16. (Diamond = 14, Netherite = 15, Gold = 22)
+This pickaxe mines with speed 12, as do all BeastBossanium Digger Items. It is a good pickaxe. It, like all BeastBossanium Gear, has enchantability level 16. (Diamond = 14, Netherite = 15, Gold = 22)<br>
+![BeastBossanium Pickaxe](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_pickaxe.png)
 ### BeastBossanium Axe
 This axe has 12 Attack Damage with 1.1 Attack Speed. It, like all BeastBossanium Gear (more on that later), can be destroyed by fire, lava, cactus, explosions and lightning.
 ### BeastBossanium Shovel
