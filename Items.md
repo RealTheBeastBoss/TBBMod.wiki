@@ -51,7 +51,8 @@ This axe has 12 Attack Damage with 1.1 Attack Speed. It, like all BeastBossanium
 This shovel is very normal, but quick.<br>
 ![BeastBossanium Shovel](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_shovel.png)
 ### BeastBossanium Hoe
-I have made the hoe very special, it has 7 attack damage instead of 1. It is also very quick at dealing damage, with 2 attack speed.
+I have made the hoe very special, it has 7 attack damage instead of 1. It is also very quick at dealing damage, with 2 attack speed.<br>
+![BeastBossanium Hoe](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_hoe.png)
 ### BeastBossanium Armour
 All these armour items are like netherite but have 1 extra Armour Toughness and Knockback resistance point. Having all armour pieces give Speed I.<br>
 The durability values are:
