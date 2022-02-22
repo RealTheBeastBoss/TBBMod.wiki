@@ -48,7 +48,8 @@ This pickaxe mines with speed 12, as do all BeastBossanium Digger Items. It is a
 This axe has 12 Attack Damage with 1.1 Attack Speed. It, like all BeastBossanium Gear (more on that later), can be destroyed by fire, lava, cactus, explosions and lightning.<br>
 ![BeastBossanium Axe](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_axe.png)
 ### BeastBossanium Shovel
-This shovel is very normal, but quick.
+This shovel is very normal, but quick.<br>
+![BeastBossanium Shovel](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_shovel.png)
 ### BeastBossanium Hoe
 I have made the hoe very special, it has 7 attack damage instead of 1. It is also very quick at dealing damage, with 2 attack speed.
 ### BeastBossanium Armour
