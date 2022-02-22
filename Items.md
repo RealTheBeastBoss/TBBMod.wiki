@@ -4,6 +4,7 @@ This is the main resource used to craft almost everything in the Mod.<br>It is s
 ![BeastBossanium Ingot](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_ingot.png)
 ### Raw BeastBossanium Chunk
 This is what you get when you mine BeastBossanium Ore, it works like the raw ores in vanilla Minecraft. It takes twice as long to smelt compared to every other item.<br>
+![Raw BeastBossanium Chunk](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/raw_beastbossanium_chunk.png)
 ### BeastBoss Wand
 This is a very useful tool, provided you have magic (you do). Here are the uses for the wand:
 1. It can change the wood type of a wooden block (not leaves, saplings, signs or doors)
