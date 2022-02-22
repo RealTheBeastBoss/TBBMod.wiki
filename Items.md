@@ -39,7 +39,8 @@ Combine a carrot with a BeastBossanium Ingot in a smithing table to get these ca
 All of these effects last 40s. Also, these carrots will not burn up in flames or lava.<br>
 ![BeastBossanium Carrot](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_carrot.png)
 ### BeastBossanium Sword
-This sword deals 10 Attack Damage. It has 1.7 Attack Speed. It, like all BeastBossanium Tools, has 2500 durability.
+This sword deals 10 Attack Damage. It has 1.7 Attack Speed. It, like all BeastBossanium Tools, has 2500 durability.<br>
+![BeastBossanium Sword](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_sword.png)
 ### BeastBossanium Pickaxe
 This pickaxe mines with speed 12, as do all BeastBossanium Digger Items. It is a good pickaxe. It, like all BeastBossanium Gear, has enchantability level 16. (Diamond = 14, Netherite = 15, Gold = 22)
 ### BeastBossanium Axe
