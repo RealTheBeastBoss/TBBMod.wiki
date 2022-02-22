@@ -23,7 +23,8 @@ This is a very useful tool, provided you have magic (you do). Here are the uses 
 Repairable with BeastBossanium Ingot.<br>
 ![BeastBoss Wand](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/wood_changer.png)
 ### BeastBoss Banana
-This is a food source that drops from BeastBoss Leaves as often as Apples drop from Oak Leaves. It restores 3.5 hunger bars and fills your saturation.<br> Has 100% chance of filling Composter level.
+This is a food source that drops from BeastBoss Leaves as often as Apples drop from Oak Leaves. It restores 3.5 hunger bars and fills your saturation.<br> Has 100% chance of filling Composter level.<br>
+![BeastBoss Banana](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_banana.png)
 ### BeastBossanium Carrot
 Combine a carrot with a BeastBossanium Ingot in a smithing table to get these carrots. As a food source, they are bad. However, there are bonuses:<br>
 * 50% chance of getting Strength I
