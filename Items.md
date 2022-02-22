@@ -20,7 +20,8 @@ This is a very useful tool, provided you have magic (you do). Here are the uses 
     * Player: Expelliarmus. (Not too sure if this works)
     * Enderman: Toggles invisibility.
 ###
-Repairable with BeastBossanium Ingot.
+Repairable with BeastBossanium Ingot.<br>
+![BeastBoss Wand](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/wood_changer.png)
 ### BeastBoss Banana
 This is a food source that drops from BeastBoss Leaves as often as Apples drop from Oak Leaves. It restores 3.5 hunger bars and fills your saturation.<br> Has 100% chance of filling Composter level.
 ### BeastBossanium Carrot
