@@ -45,7 +45,8 @@ This sword deals 10 Attack Damage. It has 1.7 Attack Speed. It, like all BeastBo
 This pickaxe mines with speed 12, as do all BeastBossanium Digger Items. It is a good pickaxe. It, like all BeastBossanium Gear, has enchantability level 16. (Diamond = 14, Netherite = 15, Gold = 22)<br>
 ![BeastBossanium Pickaxe](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_pickaxe.png)
 ### BeastBossanium Axe
-This axe has 12 Attack Damage with 1.1 Attack Speed. It, like all BeastBossanium Gear (more on that later), can be destroyed by fire, lava, cactus, explosions and lightning.
+This axe has 12 Attack Damage with 1.1 Attack Speed. It, like all BeastBossanium Gear (more on that later), can be destroyed by fire, lava, cactus, explosions and lightning.<br>
+![BeastBossanium Axe](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_axe.png)
 ### BeastBossanium Shovel
 This shovel is very normal, but quick.
 ### BeastBossanium Hoe
