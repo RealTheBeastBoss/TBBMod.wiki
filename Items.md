@@ -66,7 +66,7 @@ The durability values are:
 ![BeastBossanium Leggings](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_leggings.png)
 ![BeastBossanium Boots](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/beastbossanium_boots.png)
 ### Starbiomatic Energy Ball
-This is a fuel that smelts for 1280 seconds. (2 Stacks of Most Items) Also, better textures would be gratefully received.<br>
+This is a fuel that smelts for 1280 seconds. (2 Stacks of Most Items)<br>
 ![Starbiomatic Energy Ball](https://github.com/RealTheBeastBoss/TBBMod/blob/master/TBBMod%20Wiki%20Images/starbiomatic_energy_ball.png)
 ### Strong BeastBossanium Gear
 If you smith a piece of BeastBossanium Gear or the BeastBoss Wand with a Netherite Ingot, it will become stronger. <br>
